@@ -1,0 +1,7 @@
+pip install opencv-python deepface tf-keras
+numpy 1.26.4
+dlib
+cmake
+pyttsx3
+speech_recognition
+BeautifulSoup
